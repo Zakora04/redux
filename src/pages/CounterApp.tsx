@@ -10,7 +10,7 @@ function Counter() {
   const dispatch = useDispatch();
 
   return (
-    <div className="bg-amber-700 w-70 h-79 ">
+    <div className="">
       <div>
         <h1>{count}</h1>
         <button onClick={() => dispatch(increment())} > + </button>
